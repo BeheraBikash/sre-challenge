@@ -1,3 +1,9 @@
 node_modules/
 build/
 app/
+jmeter/results.jtl
+jmeter/report/
+.terraform/
+*.tfstate
+*.tfstate.*
+jmeter/jmeter.log
